@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809158260346",
+    "project_id": "fbtest-15861",
+    "storage_bucket": "fbtest-15861.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809158260346:android:50fcdd356c71b2a677adc3",
+        "android_client_info": {
+          "package_name": "com.example.fbtest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAShjSlC1icMIpjVmPMYJ1iahun90uwZpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
